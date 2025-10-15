@@ -1,0 +1,114 @@
+body {
+  background-image: url('/img/background1.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+}
+
+.img {
+  background-color: white;
+  opacity: 0.8;
+  border-radius: 19px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px;
+  flex-wrap: wrap;
+}
+
+.user {
+  display: flex;
+  gap: 60px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+  font-size: 22px;
+  transition: transform 0.5s ease, color 0.3s ease;
+}
+
+a:hover {
+  color: blue;
+  transform: scale(1.4);
+}
+
+img {
+  height: 70px;
+  width: auto;
+}
+
+h1 {
+  
+  text-align: center;
+  font-size: 100px;
+  color: red;
+  padding: 100px 20px 20px;
+  margin: 100px;
+  box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.5);
+  opacity: 0.8;
+  width: 400px;
+  
+  padding: 20px;
+  margin: 40px auto;
+  background-color: rgb(255, 255, 255);
+  border-radius: 20px;
+  box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.5);
+  transition: background-color 1.1s ease; 
+
+}
+h1:hover {
+  background-color: rgb(0, 12, 11);
+  transition: background-color 1.3s ease; 
+}
+
+p {
+  
+  font-weight: bold;
+  background-color: rgb(255, 0, 0);
+  color: white;
+  font-size: 30px;
+  text-align: center;
+  border-radius: 100px;
+  padding: 20px;
+  transition: background-color 1.3s ease; 
+  margin: 20px;
+}
+
+button {
+  font-weight: bold;
+  font-size: 28px;
+  width: 250px;
+  height: 80px;
+  border-radius: 15px;
+  text-align: center;
+  color: rgb(0, 0, 0);
+  background-color: rgb(226, 228, 226);
+  border: none;
+  cursor: pointer;
+  transition: background-color 1.3s ease;
+  
+}
+.button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px; 
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+p:hover{
+  color: green;
+  background-color: black;
+  transition: background-color 1.3s ease; 
+}
+button:hover {
+  background-color: rgb(1, 36, 151);
+}
